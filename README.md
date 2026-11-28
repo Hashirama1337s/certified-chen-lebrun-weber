@@ -121,6 +121,7 @@ v1.0.1: adds Open doors and figures; correction dated 2026-11-17 (a boundary-con
 
 ## Related projects
 
+- [certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton): the sibling instanton on CP^2 # -CP^2 (Page 1978) has exactly one unstable direction, proved with two replayable certificates (DOI 10.5281/zenodo.24638248); the same count for this metric stays open.
 - [certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman): a certified Evans-Coleman critical solution of radiation collapse, with exactly one growing spherical mode
 - [certified-bowen-york-spin](https://github.com/Hashirama1337s/certified-bowen-york-spin): certified spin, mass and horizons of the Bowen-York spinning black-hole family
 - [certified-kummer-k3](https://github.com/Hashirama1337s/certified-kummer-k3): a computer-certified closeness bound for the Ricci-flat metric on a Kummer K3 surface, for every bubble size up to 0.03
