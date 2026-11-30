@@ -31,7 +31,7 @@ The existence of the metric is not new. What is new is the certified location: a
 where the metric is. A second result follows from it: the CLW metric has exactly one scalar vibration mode below the
 threshold $`2\Lambda`$, where $`\Lambda`$ is the curvature constant of the space.
 
-![](brand/icon-picture.svg) **The idea in one picture.** A theorem can tell you that a mountain has a summit without telling you where it
+![Picture icon](brand/icon-picture.svg) **The idea in one picture.** A theorem can tell you that a mountain has a summit without telling you where it
 is. For this metric, that was the situation since 2008. We planted a flag and proved, relying on results we cite,
 that the true summit lies within a tiny, stated distance of the flag. **Where the picture breaks.** The "summit" is
 not a point but a whole curved four-dimensional shape, the distance is measured between two shapes at every point,
@@ -114,7 +114,7 @@ What this work leaves open, and what we noticed along the way but did not follow
 Moki & Julio (2026). A certified approximation of the Chen-LeBrun-Weber Einstein metric. Version 1.0.1. Zenodo. https://doi.org/10.5281/zenodo.24188065
 ```
 
-The DOI always resolves to the newest archived version. Version 1.0 is 10.5281/zenodo.24188066. Machine-readable: [CITATION.cff](CITATION.cff).
+The DOI always resolves to the newest archived version. Version 1.0.1 is 10.5281/zenodo.24318618; version 1.0 is 10.5281/zenodo.24188066. Machine-readable: [CITATION.cff](CITATION.cff).
 Text and data: CC BY 4.0 (`LICENSE`). Code in `code/`: MIT (`LICENSE-CODE`).
 
 v1.0.1: adds Open doors and figures; correction dated 2026-11-17 (a boundary-condition caveat withdrawn, see Section 7 item 5); no change to the certified results.
