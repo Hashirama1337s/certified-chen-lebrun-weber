@@ -11,33 +11,38 @@ Moki & Julio · 2026 · version 1.0.1
 
 ## In plain words
 
-The Chen-LeBrun-Weber (CLW) metric is a special shape of a four-dimensional space: an Einstein metric, the kind of
-geometry that solves Einstein's equations in empty space with a cosmological constant (a curved space with no time
-direction). It lives on the manifold
-$`\mathbb{CP}^2\#2\overline{\mathbb{CP}^2}`$. Its existence was proved in 2008, but nobody can write it down by a formula.
+**The big question.** Some shapes of space solve Einstein's equations exactly. The **Chen-LeBrun-Weber (CLW) metric** is
+one: a curved four-dimensional space with no time direction and a built-in curvature constant Λ. Its existence was
+proved in 2008, but nobody can write it down. Can we say, with proof, where it is?
 
-We computed a very accurate approximate version of it on a computer. Then we used interval-style arithmetic (every
-number carries a guaranteed error bar) to prove that the true metric sits within a tiny, explicit distance of our
-computed one. At every point, the two metrics differ by a factor of at most $`1 \pm 5.504\times10^{-8}`$ (about 5.5 parts
-in 100 million). This proof assumes several published results that we cite (listed in Section 7 of the paper). One of them, the one
-that names the metric as CLW, is a preprint. An earlier caveat about one boundary-condition step was withdrawn on 2026-11-17
-(Section 7, item 5 of the paper).
+**The picture.** A spirit level on a picture frame. You hang the frame by eye and the bubble sits a hair off centre.
+Because the bubble moves steadily with the tilt, its offset tells you how far the frame is from level. Our computed shape
+is the frame, how badly it misses its equation is the offset, and the true CLW metric is "level". **Where the picture
+breaks.** The offset is checked all over a four-dimensional space, patch by patch, and the steadiness is proved, not
+assumed: one number, x, must stay below 1 (it is 0.18).
+
+**The surprise.** You do not have to chase CLW directly. Chen, LeBrun and Weber built it as a point-by-point rescaling
+of a simpler kind of shape (an extremal Kähler metric), described by one function on a pentagon. So we pin down that
+function, then rescale. Bunch and Donaldson, and later Hall and Murphy, computed these shapes numerically, without proof.
+
+**What was missing.** As far as our dated search found (arXiv and Zenodo, to 12 November 2026), nobody had certified CLW
+itself; other Einstein metrics with no formula have been, and our closing step (a contraction argument) follows Buttsworth, Hadden, Heyes, Platt and
+Wiseman (2026).
+
+**Where we are.** At every point, the true CLW metric lies within a factor 1 ± 5.504 × 10⁻⁸ of our rescaled computed
+one: about 5.5 parts in 100 million. It follows that below 2Λ the space has exactly one vibration mode of the simplest
+(scalar) kind. Conditional on cited results, one a preprint (the step that names the metric as CLW). Checked by our own
+AI-assisted referee seats, not peer reviewed; the 16 failed sealed tests are listed too; full limits below.
 
 ![A pentagon divided into 80 patches, each coloured by a certified bound on how far the computed metric misses its equation; every patch is below 3.81 × 10⁻¹⁷](figures/checked-patch-by-patch.svg)
 
 *The computed metric, checked patch by patch. The space is drawn as a pentagon: each inside point stands for a doughnut surface (2-torus) of points in the 4-dimensional space, so covering the pentagon covers the whole space. The proof splits it into 80 patches; each colour is a certified upper bound on how far the scalar curvature of the computed metric misses the value its equation demands (log scale, lighter = larger). Every patch is below 3.81 × 10⁻¹⁷. From such bounds the proof concludes that the true CLW Einstein metric lies within a factor 1 ± 5.504 × 10⁻⁸ of the rescaled computed one at every point (conditional on the cited results, one of them a preprint).*
 
-The existence of the metric is not new. What is new is the certified location: an explicit, checkable statement of
-where the metric is. A second result follows from it: the CLW metric has exactly one scalar vibration mode below the
-threshold $`2\Lambda`$, where $`\Lambda`$ is the curvature constant of the space.
+**Why it matters.** A shape known only through an existence theorem now has an address anyone can check, the input
+the next open question needs: how many "downhill" directions CLW has.
 
-![Picture icon](brand/icon-picture.svg) **The idea in one picture.** A theorem can tell you that a mountain has a summit without telling you where it
-is. For this metric, that was the situation since 2008. We planted a flag and proved, relying on results we cite,
-that the true summit lies within a tiny, stated distance of the flag. **Where the picture breaks.** The "summit" is
-not a point but a whole curved four-dimensional shape, the distance is measured between two shapes at every point,
-and the proof leans on cited results, one of them a preprint.
-
-We also list every pre-registered test we ran on the way, including the 16 that failed.
+**If you want to build on this.** Re-check the final certificate and assembly in seconds ([code/RUN.md](code/RUN.md),
+step 1); the assembly ends with `GATES: 18/18 pass.  VERDICT: ALL GATES HOLD`.
 
 ## At a glance
 
@@ -69,6 +74,9 @@ We also list every pre-registered test we ran on the way, including the 16 that 
 - The proof is computer-assisted and conditional on the cited inputs listed in Section 7 of the paper.
 - The step that names the metric as CLW uses a preprint (Li-Sun). (Correction 2026-11-17: the boundary-condition step formerly listed as not fully sourced is sourced; see paper.md Section 7, item 5.)
 - Of 30 settled sealed tests, 16 FAILED and 1 was VOID; all are in the scorecard.
+- Review status: the referee reports are internal checks by the lab's own AI-assisted seats, not external peer review.
+- Not the first certified non-explicit Einstein metric: others exist (for example the Kähler-Einstein metric on dP3,
+  arXiv:2609.32655); see paper.md, Section 2.
 
 ## Reproduce and reuse
 
