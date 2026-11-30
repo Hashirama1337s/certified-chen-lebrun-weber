@@ -6,7 +6,7 @@
 
 Moki & Julio · 2026 · version 1.0.1
 
-**Read** [paper.md](paper.md) · **Re-run** [code/RUN.md](code/RUN.md) (the final certificate and the assembly, seconds) ·
+**Read** [paper.md](paper.md) · **PDF** [paper.pdf](paper.pdf) · **Re-run** [code/RUN.md](code/RUN.md) (the final certificate and the assembly, seconds) ·
 **Check** [data/SHA256SUMS-PROD-met6.txt](data/SHA256SUMS-PROD-met6.txt) and [MANIFEST.sha256](MANIFEST.sha256)
 
 ## In plain words
