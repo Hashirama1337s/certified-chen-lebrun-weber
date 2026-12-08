@@ -11,38 +11,49 @@ Moki & Julio · 2026 · version 1.0.1
 
 ## In plain words
 
-**The big question.** Some shapes of space solve Einstein's equations exactly. The **Chen-LeBrun-Weber (CLW) metric** is
+**The question.** Some shapes of space solve Einstein's equations exactly. The **Chen-LeBrun-Weber (CLW) metric** is
 one: a curved four-dimensional space with no time direction and a built-in curvature constant Λ. Its existence was
 proved in 2008, but nobody can write it down. Can we say, with proof, where it is?
 
-**The picture.** A spirit level on a picture frame. You hang the frame by eye and the bubble sits a hair off centre.
-Because the bubble moves steadily with the tilt, its offset tells you how far the frame is from level. Our computed shape
-is the frame, how badly it misses its equation is the offset, and the true CLW metric is "level". **Where the picture
-breaks.** The offset is checked all over a four-dimensional space, patch by patch, and the steadiness is proved, not
-assumed: one number, x, must stay below 1 (it is 0.18).
+**The analogy.** A spirit level on a picture frame. You hang the frame by eye and the bubble sits a hair off centre.
+The offset alone is not enough: you also need to know that the bubble moves steadily with the tilt, never jumping.
+Offset plus steadiness tells you how far the frame is from level. Our computed shape is the frame, how badly it misses
+its equation is the offset, and the true CLW metric is "level". Where the picture breaks: the offset is checked all
+over a four-dimensional space, patch by patch, and the steadiness is proved, not assumed: one number, x, must stay
+below 1 (it is 0.18).
 
 **The surprise.** You do not have to chase CLW directly. Chen, LeBrun and Weber built it as a point-by-point rescaling
 of a simpler kind of shape (an extremal Kähler metric), described by one function on a pentagon. So we pin down that
 function, then rescale. Bunch and Donaldson, and later Hall and Murphy, computed these shapes numerically, without proof.
 
-**What was missing.** As far as our dated search found (arXiv and Zenodo, to 12 November 2026), nobody had certified CLW
-itself; other Einstein metrics with no formula have been, and our closing step (a contraction argument) follows Buttsworth, Hadden, Heyes, Platt and
-Wiseman (2026).
+**What nobody knew.** As far as our dated search found (arXiv and Zenodo, to 12 November 2026), nobody had certified
+CLW itself; other Einstein metrics with no formula have been (for example a Kähler-Einstein metric on dP3), and our
+closing step (a contraction argument) follows Buttsworth, Hadden, Heyes, Platt and Wiseman (2026).
 
 **Where we are.** At every point, the true CLW metric lies within a factor 1 ± 5.504 × 10⁻⁸ of our rescaled computed
 one: about 5.5 parts in 100 million. It follows that below 2Λ the space has exactly one vibration mode of the simplest
-(scalar) kind. Conditional on cited results, one a preprint (the step that names the metric as CLW). Checked by our own
-AI-assisted referee seats, not peer reviewed; the 16 failed sealed tests are listed too; full limits below.
-
-![A pentagon divided into 80 patches, each coloured by a certified bound on how far the computed metric misses its equation; every patch is below 3.81 × 10⁻¹⁷](figures/checked-patch-by-patch.svg)
-
-*The computed metric, checked patch by patch. The space is drawn as a pentagon: each inside point stands for a doughnut surface (2-torus) of points in the 4-dimensional space, so covering the pentagon covers the whole space. The proof splits it into 80 patches; each colour is a certified upper bound on how far the scalar curvature of the computed metric misses the value its equation demands (log scale, lighter = larger). Every patch is below 3.81 × 10⁻¹⁷. From such bounds the proof concludes that the true CLW Einstein metric lies within a factor 1 ± 5.504 × 10⁻⁸ of the rescaled computed one at every point (conditional on the cited results, one of them a preprint).*
+(scalar) kind. The proof is conditional on cited results, one a preprint (the step that names the metric as CLW).
+Every test was sealed (prediction and pass bar hashed) before its run: of 30 settled seals, 13 held, 16 FAILED and 1
+was VOID. The misses include the first full assembly (MET4), which did not close: x came out at 1.246, above 1, because
+one far-corner bound was loose; the refined recomputation (MET5) closed at x = 0.177, disclosed as a calibrated
+recomputation with some checks run before its seal. Two attempts at the harder tensor count did not close either. Checked by the lab's own
+referee seats, not peer reviewed; full limits below.
 
 **Why it matters.** A shape known only through an existence theorem now has an address anyone can check, the input
 the next open question needs: how many "downhill" directions CLW has.
 
-**If you want to build on this.** Re-check the final certificate and assembly in seconds ([code/RUN.md](code/RUN.md),
+**Magic-trick line.** A space nobody can write down now has a checkable address: an explicit computed stand-in, plus a proof
+that the true shape sits within about 5.5 parts in 100 million of it, everywhere.
+
+**Ceiling line.** Conditional on cited results (one a preprint); the scalar vibration count is settled, but the count
+of downhill directions, and any hidden symmetry of free fall, remain open.
+
+If you want to build on this, re-check the final certificate and assembly in seconds ([code/RUN.md](code/RUN.md),
 step 1); the assembly ends with `GATES: 18/18 pass.  VERDICT: ALL GATES HOLD`.
+
+![A pentagon divided into 80 patches, each coloured by a certified bound on how far the computed metric misses its equation; every patch is below 3.81 × 10⁻¹⁷](figures/checked-patch-by-patch.svg)
+
+*The computed metric, checked patch by patch. The space is drawn as a pentagon: each inside point stands for a doughnut surface (2-torus) of points in the 4-dimensional space, so covering the pentagon covers the whole space. The proof splits it into 80 patches; each colour is a certified upper bound on how far the scalar curvature of the computed metric misses the value its equation demands (log scale, lighter = larger). Every patch is below 3.81 × 10⁻¹⁷. From such bounds the proof concludes that the true CLW Einstein metric lies within a factor 1 ± 5.504 × 10⁻⁸ of the rescaled computed one at every point (conditional on the cited results, one of them a preprint).*
 
 ## At a glance
 
