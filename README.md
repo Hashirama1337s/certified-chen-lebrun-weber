@@ -13,6 +13,25 @@ Moki & Julio · 2026 · version 1.0.1
 
 ## In plain words
 
+**The question.** Some shapes of space solve Einstein's equations exactly. The Chen-LeBrun-Weber metric is one: a curved four-dimensional space proved to exist in 2008. Nobody can write it down. Can we say, with proof, where it is?
+
+**The analogy.** Hang a picture frame by eye and check it with a spirit level. The bubble sits a hair off centre. If you also know that the bubble moves steadily as the frame tilts, that small offset tells you how far from level you are. Our computed shape is the frame, and the true one is "level".
+
+**The surprise.** You do not have to chase the shape directly. It is a stretched version of a simpler one, which a single function on a pentagon describes. Pin down the function, then stretch.
+
+**What nobody knew.** As far as our dated search found, nobody had certified this metric. Similar spaces had been certified before, and our closing step follows Buttsworth, Hadden, Heyes, Platt and Wiseman (2026).
+
+**Where we are.** Everywhere, the true shape lies within about 5.5 parts in 100 million of our computed one. The proof leans on cited results, one of them a preprint. Of 30 sealed tests, 13 held, 16 failed and 1 was void. Not yet reviewed by a human expert.
+
+**Why it matters.** A shape known only through "it exists" now has an address anyone can check. The next question about it, how many ways it can slide downhill, needs exactly that.
+
+**Magic-trick line.** Nobody can write this space down, and we can still tell you where it is.
+
+**Ceiling line.** The result is conditional on the cited work, and the count of downhill directions is still open.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
+
 **The question.** Some shapes of space solve Einstein's equations exactly. The **Chen-LeBrun-Weber (CLW) metric** is
 one: a curved four-dimensional space with no time direction and a built-in curvature constant Λ. Its existence was
 proved in 2008, but nobody can write it down. Can we say, with proof, where it is?
@@ -49,6 +68,8 @@ that the true shape sits within about 5.5 parts in 100 million of it, everywhere
 
 **Ceiling line.** Conditional on cited results (one a preprint); the scalar vibration count is settled, but the count
 of downhill directions, and any hidden symmetry of free fall, remain open.
+
+</details>
 
 If you want to build on this, re-check the final certificate and assembly in seconds ([code/RUN.md](code/RUN.md),
 step 1); the assembly ends with `GATES: 18/18 pass.  VERDICT: ALL GATES HOLD`.
