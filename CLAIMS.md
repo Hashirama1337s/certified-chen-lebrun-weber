@@ -78,7 +78,7 @@ Values were copied, not recomputed, except for the hashes in C69 (computed with 
 | C69 | hashes: seatE/SHA256SUMS-PROD-met6.txt has 30 entries, and sha256sum -c gives 30/30 OK (rerun 2026-11-13). Its own sha256 is 7b4c5d75c1bc12b5f5fad2d86c1c7ef461945020ef98bfc00b00b82dcb62eaee. make_cert.py is 6105370f0005dd68346952270d771d77e4d3f0a2c62de6db6697e82b946b4633 (pinned under MET6 in LEDGER). result_refined_a1.json is 45c44ca0bdf4b161640fb204d729be886e71c583d901cef157261e9763b61073 (= LEDGER:308) | seatE/SHA256SUMS-PROD-met6.txt; REFEREE-PAPER.md:5 |
 | C70 | commands (prod_A/prod_B/make_cert/assemble; run_refine.sh) | seatE/NOTES-E.md:313-319; BAR-MET2-amend2.md:17-18; BAR-MET5-amend1.md:12; seatE/run_refine.sh:16-39; seatB2/NOTES-B2.md:202 |
 | C71 | Corollary-3-only cited inputs: X. Liu 2024 book (Table 4.1 C_CR <= 0.1893 h_K; (4.2)-(4.3); Thm 3.2; Cor. 5.1 cited for Lehmann-Maehly); certinert (no pivoting asserted, Higham Thm 9.3); comparison lemma and scheduler (refereed). D. Z. Liu (Zenodo 23598158) is a different author | seatM/NOTES-M.md:103-105; seatN/NOTES-N.md:92-94; REFEREE-CLWM.md:27-29, 46-48; REFEREE-CLWT.md:75; vectors/v13_clw/src/<private>/liu_book2024.txt:1-7; PAGE/sources/liu2026/main.txt:1-3 |
-| C72 | no null attacks the refinement merge code (drop one child; sum -> max) | REFEREE-MET5.md:54 |
+| C72 | no null tests the refinement merge code (drop one child; sum -> max) | REFEREE-MET5.md:54 |
 | C73 | Section 2 citations. dP3 authors, Platt et al. 2611.16908, Wang 2606.05519, Buttsworth-Hodgkinson 2412.01184, 2504.21644, Bunch-Donaldson 0803.0987, Hall-Murphy 1206.5489 Thm 1.1 (2.11 Lambda), Maschler AIP 1093 (2009) 132. CLW: arXiv:0705.0710v2, title and authors. LeBrun: title, J. Reine Angew. Math. issue 678, 2013, DOI 10.1515/crelle.2012.006, arXiv:1009.1270. Page range 69-94 is UNVERIFIED | PRIOR-ART-CERT.md:8, 23-35; vectors/v13_clw/src/0705.0710.txt:1-3; Crossref api.crossref.org/works/10.1515/crelle.2012.006 and arxiv.org/abs/1009.1270 (fetched 2026-11-13) |
 | C74 | REFEREE-SCHED item 4: 2.639788 Lambda on M30 -> about 2.63977 Lambda on the true metric (referee arithmetic, not a certificate) | REFEREE-SCHED.md:12, 61-62 |
 
@@ -104,3 +104,9 @@ Values were copied, not recomputed, except for the hashes in C69 (computed with 
 - Section 2: Bunch-Donaldson (0803.0987), Buttsworth-Hodgkinson (2412.01184), Wang (2504.21644, 2606.05519) were opened
   and the text adjusted to them; the authors of 2611.16908 are Douglas, Gomez-Serrano, Lehmann, Platt and Qi.
 - Section 9 was rewritten for this repository (code/, data/); the lab commands are quoted there.
+
+## Order of control runs, MET3 (note of 2026-12-23)
+- MET3 (seal 49a2fe684b): the mutation test named in its bar ran on 12 November 2026, before `jets.py` and `certify.py`
+  were changed under sealed amendments; only two smaller unit tests were run again before the main run. On 23 December
+  2026 the mutation test was run on the final code, with the same result as recorded: 80 of 80 values contained, and 40
+  of 80 with the guard removed. The certified result is unchanged.

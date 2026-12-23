@@ -458,7 +458,7 @@ Additional inputs cited only by Corollary 3 (BAR-CLWM/CLWN/CLWT) [C71]:
   - each was refereed with fixes [C47-C49];
   - the referee's containment controls (REFEREE-CM fix 1) were not yet part of the sealed control list when MET5/MET6 ran [C47].
     They were run afterwards on the same pinned code as BAR-CTRL1, with required-to-fail negatives (Section 3.7).
-  - No null yet attacks the refinement merge code; for example, dropping one child or replacing a sum by a max should be
+  - No null yet tests the refinement merge code; for example, dropping one child or replacing a sum by a max should be
     caught (REFEREE-MET5 (3)) [C72].
 - **The certified residual is far above the true residual.** The certified $`\alpha_1=7.2\times10^{-14}`$ is about
   $`3\times10^{6}`$ times the sampled value $`2.4\times10^{-20}`$ (before refinement, MET4's was about 7 orders looser). The
